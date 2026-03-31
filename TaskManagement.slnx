@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Task.API/Task.API.csproj" Id="e54ee3a8-0365-485f-9dc5-dd06ce77172f" />
+  <Project Path="Task.Application/Task.Services.csproj" Id="5c2a0c24-1982-4c4a-ab5e-e86ce743f750" />
+  <Project Path="Task.Communication/Task.Communication.csproj" Id="0610a238-7ef8-480b-8a53-75ca18e81a4b" />
+</Solution>
