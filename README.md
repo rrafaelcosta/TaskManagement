@@ -42,7 +42,7 @@ dotnet --version
 1. Clone o repositorio:
 
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/rrafaelcosta/TaskManagement.git
 cd TaskManagement
 ```
 
